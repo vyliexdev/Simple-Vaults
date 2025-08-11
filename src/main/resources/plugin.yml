@@ -1,0 +1,17 @@
+name: Simple-Vaults
+version: '1.0'
+main: org.vyliex.dev.simpleVaults.SimpleVaults
+api-version: '1.21'
+author: vyliex
+commands:
+  pv:
+    description: Opening vault
+    usage: /pv <number>
+  pvbak:
+    description: Look player vaults (Admin)
+    usage: /pvlook <player> <number>
+permissions:
+  simplevault.admin:
+    default: op
+    description: The ability to open other players vaults
+
